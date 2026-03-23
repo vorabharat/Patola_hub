@@ -1,0 +1,17 @@
+<svg width="300" height="100" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <pattern patternUnits="userSpaceOnUse" height="20" width="20" id="patolaPattern">
+   <rect id="svg_1" fill="#7f1d1d" height="20" width="20"/>
+   <circle id="svg_2" fill="#f59e0b" r="4" cy="10" cx="10"/>
+   <path id="svg_3" stroke-width="2" stroke="#db2777" d="m0,0l20,20m0,-20l-20,20"/>
+  </pattern>
+ </defs>
+ <!-- Icon -->
+ <!-- Text -->
+ <g>
+  <title>Layer 1</title>
+  <rect id="svg_4" fill="url(#patolaPattern)" rx="15" height="80" width="80" y="10" x="10"/>
+  <text id="svg_5" font-family="Arial" fill="white" text-anchor="middle" font-size="35" y="60" x="50">P</text>
+  <text id="svg_6" font-weight="bold" font-family="Arial" fill="#7f1d1d" font-size="28" y="55" x="110">Patola Hub</text>
+ </g>
+</svg>
